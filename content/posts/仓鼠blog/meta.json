@@ -1,0 +1,15 @@
+{
+  "title": "仓鼠blog",
+  "slug": "仓鼠blog",
+  "excerpt": "仓鼠",
+  "category": "默认分类",
+  "tags": [
+    "test"
+  ],
+  "cover": "/api/assets/cover-mxa8xhny-87acd4.webp",
+  "publishedAt": "2026-12-05T00:00:00.000Z",
+  "updatedAt": "2026-12-05T10:03:36.199Z",
+  "featured": true,
+  "draft": false,
+  "author": "仓鼠"
+}
